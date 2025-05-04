@@ -1,16 +1,17 @@
-## Hi there 👋
+# Olá, eu sou o Guilherme Brasil 👋
 
-<!--
-**guimelobs/guimelobs** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Desenvolvedor Web Fullstack  
+🚀 PHP | JavaScript | MySQL  
+🎯 Focado em back-end, apaixonado por interfaces.
 
-Here are some ideas to get you started:
+## 📌 Projetos em destaque
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📫 Contato
+
+- Email: guimelobs1@gmail.com
+- [LinkedIn](https://www.linkedin.com/in/guilherme-melo-6a65b6285/)
+- [Portfólio Online](https://guimelobs.github.io/portfolio)
+
+---
+
+![Guilherme's GitHub stats](https://github-readme-stats.vercel.app/api?username=guimelobs&show_icons=true&theme=dark)
