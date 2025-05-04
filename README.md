@@ -10,7 +10,6 @@
 
 - Email: guimelobs1@gmail.com
 - [LinkedIn](https://www.linkedin.com/in/guilherme-melo-6a65b6285/)
-- [Portfólio Online](https://guimelobs.github.io/portfolio)
 
 ---
 
