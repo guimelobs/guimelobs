@@ -1,6 +1,6 @@
 # Olá, eu sou o Guilherme Brasil 👋
 
-💻 Desenvolvedor Web Fullstack  
+💻 Desenvolvedor Back-end.  
 🚀 PHP | JavaScript | MySQL  
 🎯 Focado em back-end, apaixonado por interfaces.
 
