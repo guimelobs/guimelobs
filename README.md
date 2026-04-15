@@ -4,7 +4,7 @@
 
 **Desenvolvedor Back-end** apaixonado por construir sistemas robustos e interfaces que fazem a diferença.
 
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/guilherme-melo-6a65b6285/)
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/guilherme-brasil-6a65b6285/)
 [![Gmail](https://img.shields.io/badge/-Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:guimelobs1@gmail.com)
 
 </div>
