@@ -33,39 +33,3 @@
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 </div>
-
----
-
-### 📌 Projetos em destaque
-
-<!-- Substitua pelos seus repositórios reais -->
-<div align="center">
-
-[![Repo Card](https://github-readme-stats.vercel.app/api/pin/?username=guimelobs&repo=NOME-DO-REPO&theme=dark&hide_border=true)](https://github.com/guimelobs/NOME-DO-REPO)
-[![Repo Card](https://github-readme-stats.vercel.app/api/pin/?username=guimelobs&repo=NOME-DO-REPO-2&theme=dark&hide_border=true)](https://github.com/guimelobs/NOME-DO-REPO-2)
-
-</div>
-
----
-
-### 📊 GitHub Stats
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=guimelobs&show_icons=true&theme=dark&hide_border=true&count_private=true)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=guimelobs&layout=compact&theme=dark&hide_border=true)
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=guimelobs&theme=dark&hide_border=true)
-
-</div>
-
----
-
-<div align="center">
-
-![Snake animation](https://github.com/guimelobs/guimelobs/blob/output/github-contribution-grid-snake-dark.svg)
-
-*⭐ Se curtiu algum projeto, deixa uma star!*
-
-</div>
