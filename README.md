@@ -43,7 +43,7 @@ Construo aplicações web com foco em **back-end**: modelagem de dados, APIs, fi
 | Projeto | O que é | Stack |
 | :-- | :-- | :-- |
 | [**Pulso**](https://github.com/guimelobs/pulso-n8n-monitor) | Monitor de automações **n8n**: acompanhe execuções e falhas em um painel só | Laravel · React · Docker |
-| [**guimelobs.github.io**](https://github.com/guimelobs/guimelobs.github.io) | Meu site pessoal | JavaScript |
+| [**guimelobs.github.io**](https://guimelobs.github.io) | Meu site pessoal | JavaScript |
 
 ## Vamos conversar
 
